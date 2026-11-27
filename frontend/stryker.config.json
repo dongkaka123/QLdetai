@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "testRunner": "vitest",
+  "mutate": [
+    "src/api.ts:155-218"
+  ],
+  "reporters": [
+    "clear-text",
+    "html",
+    "json"
+  ],
+  "htmlReporter": {
+    "fileName": "../test-results/mutation/frontend-mutation-report.html"
+  },
+  "jsonReporter": {
+    "fileName": "../test-results/mutation/frontend-mutation-report.json"
+  },
+  "vitest": {
+    "configFile": "vitest.config.ts"
+  }
+}

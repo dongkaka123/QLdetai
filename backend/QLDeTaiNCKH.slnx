@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="QLDeTaiNCKH.Api/QLDeTaiNCKH.Api.csproj" />
+  <Project Path="QLDeTaiNCKH.Tests/QLDeTaiNCKH.Tests.csproj" />
+</Solution>

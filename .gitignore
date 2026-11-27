@@ -1,0 +1,31 @@
+# .NET / C# build outputs
+**/bin/
+**/obj/
+**/.vs/
+**/TestResults/
+**/StrykerOutput/
+*.user
+*.suo
+
+# Node / Frontend dependencies & build outputs
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.stryker-tmp/
+**/*.tsbuildinfo
+frontend/playwright-report/
+frontend/test-results/
+
+# Generated test artifacts (keep visual-baselines for Playwright snapshot tests)
+test-results/*
+!test-results/visual-baselines/
+
+# Local runtime uploads / backups / local architecture viewer
+storage/backups/
+floorplan/
+
+# Environment & OS files
+.env
+.env.*
+Thumbs.db
+.DS_Store

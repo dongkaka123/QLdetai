@@ -1,0 +1,16 @@
+{
+  "stryker-config": {
+    "project": "QLDeTaiNCKH.Api.csproj",
+    "mutate": [
+      "**/RuleMathHelper.cs",
+      "**/PasswordAndJwtHelper.cs",
+      "**/DocumentExportHelper.cs"
+    ],
+    "test-case-filter": "FullyQualifiedName~QLDeTaiNCKH.Tests.Unit",
+    "reporters": [
+      "html",
+      "cleartext"
+    ],
+    "report-file-name": "backend-mutation-report"
+  }
+}
